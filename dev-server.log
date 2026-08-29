@@ -1,0 +1,205 @@
+
+> zomato-lite@0.1.0 dev
+> next dev
+
+ ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\ARYAMAN PANDEY\package-lock.json as the root directory.
+ To silence this warning, set `outputFileTracingRoot` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/output#caveats for more information.
+ Detected additional lockfiles: 
+   * C:\Users\ARYAMAN PANDEY\OneDrive\Desktop\zomato-lite\package-lock.json
+
+   ▲ Next.js 15.5.24
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.5:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 3.8s
+ ○ Compiling / ...
+ ✓ Compiled / in 2.3s (567 modules)
+ GET / 200 in 3009ms
+ ○ Compiling /api/restaurants/[id] ...
+ ✓ Compiled /api/restaurants/[id] in 1391ms (577 modules)
+ GET /api/health 404 in 1677ms
+ GET /api/restaurants/1 200 in 4065ms
+ ✓ Compiled /api/reviews in 343ms (579 modules)
+ POST /api/reviews 400 in 718ms
+ POST /api/reviews 400 in 265ms
+ GET /api/restaurants/2 404 in 142ms
+ POST /api/reviews 201 in 703ms
+ POST /api/reviews 400 in 19ms
+ GET /api/restaurants/999 404 in 127ms
+ GET /api/restaurants/1 200 in 1014ms
+ ✓ Compiled in 1199ms (232 modules)
+ ✓ Compiled in 212ms (232 modules)
+ ✓ Compiled /api/restaurants in 506ms (322 modules)
+ GET /api/restaurants 200 in 2257ms
+ ○ Compiling / ...
+ ✓ Compiled / in 1083ms (581 modules)
+ GET / 200 in 1652ms
+ ✓ Compiled in 415ms (237 modules)
+ GET /api/restaurants 200 in 427ms
+ GET / 200 in 300ms
+ ✓ Compiled in 474ms (237 modules)
+ ✓ Compiled in 134ms (237 modules)
+ ✓ Compiled in 274ms (237 modules)
+ ✓ Compiled in 198ms (237 modules)
+ ✓ Compiled in 427ms (237 modules)
+ ✓ Compiled in 633ms (244 modules)
+ ✓ Compiled /api/restaurants/[id] in 154ms (104 modules)
+ ○ Compiling /restaurants/[id] ...
+ ✓ Compiled /restaurants/[id] in 1214ms (654 modules)
+ GET /api/restaurants/1 200 in 2132ms
+ GET /restaurants/1 200 in 2519ms
+ GET /restaurants/999 200 in 100ms
+ ✓ Compiled / in 178ms (423 modules)
+ GET / 200 in 450ms
+ ⨯ [Error: The router state header was sent but could not be parsed.]
+ ⨯ [Error: The router state header was sent but could not be parsed.] {
+  page: '/restaurants/1'
+}
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 2.5s (1006 modules)
+ GET /restaurants/1 500 in 4080ms
+ GET / 200 in 236ms
+ GET /restaurants/1 200 in 86ms
+ ✓ Compiled /api/restaurants in 335ms (619 modules)
+ GET /api/restaurants 200 in 775ms
+ GET /api/restaurants/1 200 in 741ms
+ ✓ Compiled in 491ms (510 modules)
+ ✓ Compiled /restaurants/[id] in 288ms (498 modules)
+ GET /restaurants/1 200 in 685ms
+ ✓ Compiled /api/restaurants/[id] in 178ms (517 modules)
+ GET /api/restaurants/1 200 in 1250ms
+ ✓ Compiled /api/reviews in 261ms (519 modules)
+ POST /api/reviews 400 in 348ms
+ POST /api/reviews 400 in 30ms
+ POST /api/reviews 400 in 30ms
+ POST /api/reviews 400 in 29ms
+ POST /api/reviews 400 in 26ms
+ POST /api/reviews 201 in 571ms
+ GET /api/restaurants/1 200 in 376ms
+ GET /restaurants/1 200 in 344ms
+ ✓ Compiled in 388ms (402 modules)
+ ✓ Compiled in 213ms (402 modules)
+ GET /api/restaurants/1 200 in 873ms
+ GET /restaurants/1 200 in 79ms
+ ✓ Compiled in 463ms (402 modules)
+ ✓ Compiled in 379ms (402 modules)
+ ✓ Compiled in 243ms (402 modules)
+ ✓ Compiled /api/restaurants in 178ms (204 modules)
+ GET /api/restaurants 200 in 566ms
+ GET /api/restaurants?search=burrito 200 in 120ms
+ GET /api/restaurants?search=ludhiana 200 in 101ms
+ GET /api/restaurants?search=indian 200 in 112ms
+ GET /api/restaurants?search=sector 200 in 104ms
+ GET /api/restaurants?search=32 200 in 124ms
+ GET /api/restaurants?search=zzz 200 in 120ms
+ ✓ Compiled / in 412ms (507 modules)
+ GET / 200 in 707ms
+ GET / 200 in 278ms
+ GET /api/restaurants 200 in 514ms
+ ✓ Compiled /favicon.ico in 503ms (509 modules)
+ GET /favicon.ico 200 in 677ms
+ GET / 200 in 409ms
+ ⚠ Cross origin request detected from 192.168.1.5 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET /api/restaurants 200 in 139ms
+ GET / 200 in 181ms
+ GET /favicon.ico 200 in 21ms
+ GET /api/restaurants 200 in 127ms
+ GET / 200 in 90ms
+ GET /api/restaurants 200 in 321ms
+ GET / 200 in 204ms
+ GET /favicon.ico 200 in 27ms
+ GET /api/restaurants 200 in 107ms
+ GET / 200 in 123ms
+ ✓ Compiled /restaurants/[id] in 447ms (524 modules)
+ GET /restaurants/1 200 in 1043ms
+ ○ Compiling /api/restaurants/[id] ...
+ ✓ Compiled /api/restaurants/[id] in 616ms (526 modules)
+ GET /favicon.ico 200 in 730ms
+ GET /api/restaurants 200 in 1098ms
+ GET /api/restaurants/1 200 in 1667ms
+ GET /api/restaurants/1 200 in 411ms
+ GET / 200 in 158ms
+ GET /api/restaurants 200 in 292ms
+ GET /api/restaurants 200 in 107ms
+ GET / 200 in 200ms
+ GET /favicon.ico 200 in 23ms
+ GET /api/restaurants 200 in 11ms
+ GET / 200 in 69ms
+ GET /favicon.ico 200 in 23ms
+ GET /api/restaurants 200 in 330ms
+ GET / 200 in 111ms
+ GET /api/restaurants 200 in 357ms
+ GET / 200 in 88ms
+ GET /api/restaurants 200 in 391ms
+ GET / 200 in 228ms
+ GET /favicon.ico 200 in 24ms
+ GET /api/restaurants 200 in 115ms
+ GET /api/restaurants/1 200 in 1019ms
+ GET / 200 in 138ms
+ GET /favicon.ico 200 in 115ms
+ GET / 200 in 266ms
+ GET /api/restaurants 200 in 208ms
+ GET /favicon.ico 200 in 19ms
+ GET /api/restaurants 200 in 99ms
+ GET /restaurants/1 200 in 124ms
+ GET /api/restaurants/1 200 in 774ms
+ GET /api/restaurants/1 200 in 443ms
+ GET / 200 in 217ms
+ GET /favicon.ico 200 in 19ms
+ GET /api/restaurants 200 in 299ms
+ GET /api/restaurants?search=burrito 200 in 223ms
+ GET /api/restaurants?search=indian 200 in 113ms
+ GET /api/restaurants?search=sector 200 in 148ms
+ GET /api/restaurants?search=zzznope 200 in 147ms
+ GET /api/restaurants 200 in 218ms
+ GET /restaurants/1 200 in 216ms
+ GET /api/restaurants/1 200 in 552ms
+ GET /api/restaurants/1 200 in 376ms
+ ✓ Compiled /api/reviews in 479ms (528 modules)
+ POST /api/reviews 201 in 780ms
+ GET /api/restaurants/1 200 in 762ms
+ GET /api/restaurants/1 200 in 872ms
+ GET / 200 in 352ms
+ GET /favicon.ico 200 in 30ms
+ GET /api/restaurants 200 in 123ms
+ GET /api/restaurants?search=burrito 200 in 117ms
+ GET /api/restaurants?search=indian 200 in 362ms
+ GET /api/restaurants?search=sector 200 in 220ms
+ GET /api/restaurants?search=zzznope 200 in 130ms
+ GET /api/restaurants 200 in 154ms
+ GET /restaurants/1 200 in 86ms
+ GET /api/restaurants/1 200 in 598ms
+ GET /api/restaurants/1 200 in 402ms
+ POST /api/reviews 201 in 534ms
+ GET /api/restaurants/1 200 in 434ms
+ ✓ Compiled in 389ms (402 modules)
+ GET / 200 in 87ms
+ GET / 200 in 82ms
+ ✓ Compiled in 177ms (402 modules)
+ GET / 200 in 80ms
+ GET / 200 in 83ms
+ GET /restaurants/999 200 in 203ms
+ GET /favicon.ico 200 in 26ms
+ GET /api/restaurants/999 404 in 281ms
+ GET /api/restaurants/1 200 in 896ms
+ GET / 200 in 59ms
+ GET /restaurants/1 200 in 83ms
+ GET /api/restaurants/1 200 in 2089ms
+ GET / 200 in 245ms
+ GET /api/restaurants 200 in 437ms
+ GET / 200 in 136ms
+ GET /favicon.ico 200 in 30ms
+ GET /api/restaurants 200 in 135ms
+ GET /restaurants/1 200 in 81ms
+ GET /api/restaurants/1 200 in 1112ms
+ GET /api/restaurants/1 200 in 572ms
+ GET / 200 in 244ms
+ GET /api/restaurants 200 in 373ms
+ GET /api/restaurants 200 in 350ms
+ GET / 200 in 107ms
+ GET /api/restaurants 200 in 284ms
